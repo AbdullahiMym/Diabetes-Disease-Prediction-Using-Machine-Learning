@@ -25,7 +25,7 @@ Python, scikit-learn, imbalanced-learn, Jupyter Notebook
 
 ## How to Run
 1. Install the libraries: `pip install pandas numpy scikit-learn imbalanced-learn jupyter`
-2. Download the dataset: [add link]
+2. Download the dataset: (https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset)
 3. Open `diabetes_prediction.ipynb` and run all cells
 
 ## Limitations
