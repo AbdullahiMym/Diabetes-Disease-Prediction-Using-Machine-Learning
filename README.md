@@ -2,8 +2,6 @@
 
 This project predicts whether a person has diabetes, using a dataset of 100,000 records with 13 input features.
 
-## The Challenge
-The data is imbalanced: only about 8.5% of test records are diabetic. A model that always predicts "no diabetes" would score about 91% accuracy while finding no diabetics, so I focused on precision, recall and F1-score.
 
 ## Method
 1. Preprocessed the data and encoded categorical features
